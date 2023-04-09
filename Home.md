@@ -4,3 +4,6 @@
 * [Build LLVM on Ubuntu/WSL](llvm-ubuntu)
 * [Build LLVM on Windows](llvm-windows)
 
+# Links
+* Project site https://aglang.org - documentation, blog, downloads, tutorials, discussions etc.
+* Hackaday project page https://hackaday.io/project/190397-argentum-programming-language
